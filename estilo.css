@@ -33,3 +33,7 @@ input[aria-invalid=true] { border: 2px solid #b3261e; }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 14px; border: 1px solid var(--linea); border-radius: 8px; background: #fff; font-size: 14px; }
 footer { padding-block: 24px 40px; border-top: 1px solid var(--linea); color: var(--suave); font-size: 15px; }
 @media (min-width: 760px) { .oferta { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; } }
+
+#visual:has(img) { display: grid; grid-template-columns: 3fr 2fr; gap: 8px; }
+#visual img { height: 100%; object-fit: cover; background: #fff; }
+#visual img + img { object-fit: contain; }
