@@ -9,9 +9,9 @@ window.CONFIG = {
   "fotos": [],
   "goatcounter": null,
   "producto": {
-    "nombre": "Kit de bolsas al vacío con bomba manual",
-    "precio": 24.99,
-    "bolsas": 8,
+    "nombre": "Inflador de llantas de 12 V con manómetro",
+    "precio": 26.99,
+    "incluye": "cable para la toma de 12 V del carro y 3 adaptadores para balones e inflables",
     "medidas": null
   }
 }
