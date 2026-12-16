@@ -4,34 +4,33 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Llanta Lista · Inflador de llantas de 12 V</title>
-<meta name="description" content="Infla las llantas con la toma de 12 V de tu carro. Entrega en Guayaquil y pago al recibir.">
+<title>Casa Lista · Limpiador a vapor de mano</title>
+<meta name="description" content="Afloja la grasa pegada de la cocina con vapor. Entrega en Guayaquil y pago al recibir.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <p class="aviso" id="aviso" hidden></p>
-<header><a class="marca" href="index.html">Llanta Lista</a><a href="legales.html">Cambios y políticas</a></header>
+<header><a class="marca" href="index.html">Casa Lista</a><a href="legales.html">Cambios y políticas</a></header>
 
 <main>
   <section class="oferta">
     <figure>
       <div id="visual">
-        <svg viewBox="0 0 400 300" role="img" aria-label="Ilustración: un inflador con manómetro conectado a una llanta">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Ilustración: un limpiador a vapor de mano soltando vapor sobre una superficie">
           <rect width="400" height="300" fill="#dcebe6"/>
-          <circle cx="285" cy="150" r="88" fill="#17453b"/><circle cx="285" cy="150" r="54" fill="#fff"/><circle cx="285" cy="150" r="16" fill="#17453b"/>
-          <path d="M285 98v104M233 150h104" stroke="#17453b" stroke-width="8"/>
-          <path d="M130 190c50 46 80-4 112-18" fill="none" stroke="#e8825a" stroke-width="9" stroke-linecap="round"/>
-          <rect x="36" y="112" width="104" height="122" rx="14" fill="#f4c56a" stroke="#17453b" stroke-width="4"/>
-          <circle cx="88" cy="158" r="28" fill="#fff" stroke="#17453b" stroke-width="4"/>
-          <path d="M88 158l14-14" stroke="#e8825a" stroke-width="5" stroke-linecap="round"/>
-          <path d="M60 210h56" stroke="#17453b" stroke-width="7" stroke-linecap="round"/>
-          <path d="M16 240h368" stroke="#17453b" stroke-width="3"/>
+          <path d="M16 252h368" stroke="#17453b" stroke-width="3"/>
+          <path d="M88 108q0-44 48-44h44q34 0 34 34" fill="none" stroke="#17453b" stroke-width="18" stroke-linecap="round"/>
+          <path d="M66 138q0-32 32-32h104q40 0 40 40v74q0 26-26 26H92q-26 0-26-26z" fill="#f4c56a" stroke="#17453b" stroke-width="4"/>
+          <circle cx="150" cy="178" r="26" fill="#fff" stroke="#17453b" stroke-width="4"/>
+          <path d="M150 164c9 12 13 17 13 22a13 13 0 0 1-26 0c0-5 4-10 13-22z" fill="#17453b"/>
+          <path d="M242 128h34l18 12v16l-18 10h-34z" fill="#17453b"/>
+          <path d="M306 132c16-12 22 12 38 0M308 150c18-12 26 12 46 0M306 168c16-12 22 12 38 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
         </svg>
       </div>
       <figcaption id="pie">Ilustración, no es una foto del producto.</figcaption>
     </figure>
     <div>
-      <h1>Infla tus llantas donde estés, desde la toma de tu carro</h1>
+      <h1>Afloja la grasa pegada de tu cocina con vapor</h1>
       <p id="contenido"></p>
       <p class="precio"><strong id="precio"></strong> precio final, envío en <span data-v="ciudad"></span> incluido</p>
       <a class="boton" href="#pedido">Pedir y pagar al recibir</a>
@@ -44,14 +43,21 @@
   </section>
 
   <section>
+    <h2>Dónde ayuda</h2>
+    <ul>
+      <li><b>Cocina:</b> hornillas, campana y salpicaduras de grasa.</li>
+      <li><b>Baño:</b> juntas y rincones donde no entra la esponja.</li>
+      <li><b>Vidrios:</b> con el jalador incluido.</li>
+    </ul>
     <h2>Cómo se usa</h2>
     <ol>
-      <li>Conecta el cable a la toma de 12 V del carro.</li>
-      <li>Ajusta la manguera a la válvula de la llanta y enciende el inflador.</li>
-      <li>Mira el manómetro y apágalo al llegar a la presión que indica el fabricante de tu vehículo.</li>
+      <li>Desenchufado y frío, llena el tanque de 450 ml con agua usando el vaso y el embudo.</li>
+      <li>Cierra bien la tapa, conéctalo y espera a que caliente.</li>
+      <li>Presiona el gatillo, pasa el vapor y retira la suciedad con un paño.</li>
     </ol>
     <h2>Antes de comprar</h2>
-    <p>Necesita una toma de 12 V que funcione: no tiene batería. No se apaga solo, así que no lo dejes sin vigilancia. Sirve para recuperar presión, pero no repara pinchazos ni reemplaza a una vulcanizadora si la llanta está dañada.</p>
+    <p>Funciona con cable (1000 W<span id="voltaje"></span>); no tiene batería. El vapor afloja la suciedad, pero después hay que pasar un paño, y las manchas viejas pueden necesitar varias pasadas o no salir del todo. No lo uses en madera sin sellar ni en superficies que se dañen con calor o humedad.</p>
+    <p><b>Cuidado: el vapor quema.</b> No lo apuntes a personas, animales ni enchufes. Mantenlo lejos de los niños. Nunca abras la tapa mientras esté caliente o con presión.</p>
   </section>
 
   <section id="pedido">
@@ -62,7 +68,7 @@
       <label>Celular <input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="09XXXXXXXX" maxlength="20" required></label>
       <label>Dirección en <span data-v="ciudad"></span> <input name="direccion" autocomplete="street-address" maxlength="160" required></label>
       <label>Referencia para el repartidor <small>(opcional)</small> <input name="referencia" maxlength="120"></label>
-      <div class="total"><span>1 inflador, envío incluido</span><strong id="total"></strong></div>
+      <div class="total"><span>1 limpiador a vapor, envío incluido</span><strong id="total"></strong></div>
       <label class="check"><input type="checkbox" name="acepta" required> <span>Confirmo este pedido por el total indicado y acepto las <a href="legales.html" target="_blank" rel="noopener">condiciones y el aviso de privacidad</a>.</span></label>
       <p id="error" role="alert"></p>
       <button class="boton" type="submit">Enviar pedido por WhatsApp</button>
