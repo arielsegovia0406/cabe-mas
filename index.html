@@ -4,34 +4,34 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cabe Más · Kit de bolsas al vacío con bomba</title>
-<meta name="description" content="Guarda edredones y cobijas en menos espacio, sin aspiradora. Entrega en Guayaquil y pago al recibir.">
+<title>Llanta Lista · Inflador de llantas de 12 V</title>
+<meta name="description" content="Infla las llantas con la toma de 12 V de tu carro. Entrega en Guayaquil y pago al recibir.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <p class="aviso" id="aviso" hidden></p>
-<header><a class="marca" href="index.html">Cabe Más</a><a href="legales.html">Cambios y políticas</a></header>
+<header><a class="marca" href="index.html">Llanta Lista</a><a href="legales.html">Cambios y políticas</a></header>
 
 <main>
   <section class="oferta">
     <figure>
       <div id="visual">
-        <svg viewBox="0 0 400 300" role="img" aria-label="Ilustración: una pila de cobijas antes y después de guardarla al vacío">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Ilustración: un inflador con manómetro conectado a una llanta">
           <rect width="400" height="300" fill="#dcebe6"/>
-          <g fill="#e8825a"><rect x="34" y="104" width="140" height="44" rx="22"/><rect x="34" y="188" width="140" height="44" rx="22"/></g>
-          <rect x="28" y="146" width="152" height="44" rx="22" fill="#f4c56a"/>
-          <path d="M194 170h28m-9-9 9 9-9 9" fill="none" stroke="#17453b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="236" y="190" width="140" height="42" rx="7" fill="#fff" stroke="#17453b" stroke-width="2"/>
-          <g><rect x="246" y="197" width="120" height="9" rx="4" fill="#e8825a"/><rect x="246" y="207" width="120" height="9" rx="4" fill="#f4c56a"/><rect x="246" y="217" width="120" height="9" rx="4" fill="#e8825a"/></g>
-          <circle cx="306" cy="190" r="8" fill="#17453b"/>
-          <path d="M306 182v-52m-19 0h38m-28 0v-44h18v44" fill="none" stroke="#17453b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M20 235h360" stroke="#17453b" stroke-width="3"/>
+          <circle cx="285" cy="150" r="88" fill="#17453b"/><circle cx="285" cy="150" r="54" fill="#fff"/><circle cx="285" cy="150" r="16" fill="#17453b"/>
+          <path d="M285 98v104M233 150h104" stroke="#17453b" stroke-width="8"/>
+          <path d="M130 190c50 46 80-4 112-18" fill="none" stroke="#e8825a" stroke-width="9" stroke-linecap="round"/>
+          <rect x="36" y="112" width="104" height="122" rx="14" fill="#f4c56a" stroke="#17453b" stroke-width="4"/>
+          <circle cx="88" cy="158" r="28" fill="#fff" stroke="#17453b" stroke-width="4"/>
+          <path d="M88 158l14-14" stroke="#e8825a" stroke-width="5" stroke-linecap="round"/>
+          <path d="M60 210h56" stroke="#17453b" stroke-width="7" stroke-linecap="round"/>
+          <path d="M16 240h368" stroke="#17453b" stroke-width="3"/>
         </svg>
       </div>
-      <figcaption id="pie">Ilustración. El volumen que ahorras depende de la prenda.</figcaption>
+      <figcaption id="pie">Ilustración, no es una foto del producto.</figcaption>
     </figure>
     <div>
-      <h1>Tus cobijas, en menos espacio y sin aspiradora</h1>
+      <h1>Infla tus llantas donde estés, desde la toma de tu carro</h1>
       <p id="contenido"></p>
       <p class="precio"><strong id="precio"></strong> precio final, envío en <span data-v="ciudad"></span> incluido</p>
       <a class="boton" href="#pedido">Pedir y pagar al recibir</a>
@@ -46,12 +46,12 @@
   <section>
     <h2>Cómo se usa</h2>
     <ol>
-      <li>Guarda la ropa <b>limpia y completamente seca</b>.</li>
-      <li>Cierra bien la bolsa y coloca la bomba sobre la válvula.</li>
-      <li>Saca el aire y vuelve a tapar la válvula.</li>
+      <li>Conecta el cable a la toma de 12 V del carro.</li>
+      <li>Ajusta la manguera a la válvula de la llanta y enciende el inflador.</li>
+      <li>Mira el manómetro y apágalo al llegar a la presión que indica el fabricante de tu vehículo.</li>
     </ol>
     <h2>Antes de comprar</h2>
-    <p>La bolsa no seca la ropa: si la guardas húmeda, puede aparecer moho. No la uses con cuero ni pieles, y mantenla lejos de niños pequeños y objetos punzantes. Con el tiempo puede entrar algo de aire; basta con volver a bombear.</p>
+    <p>Necesita una toma de 12 V que funcione: no tiene batería. No se apaga solo, así que no lo dejes sin vigilancia. Sirve para recuperar presión, pero no repara pinchazos ni reemplaza a una vulcanizadora si la llanta está dañada.</p>
   </section>
 
   <section id="pedido">
@@ -62,7 +62,7 @@
       <label>Celular <input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="09XXXXXXXX" maxlength="20" required></label>
       <label>Dirección en <span data-v="ciudad"></span> <input name="direccion" autocomplete="street-address" maxlength="160" required></label>
       <label>Referencia para el repartidor <small>(opcional)</small> <input name="referencia" maxlength="120"></label>
-      <div class="total"><span>1 kit, envío incluido</span><strong id="total"></strong></div>
+      <div class="total"><span>1 inflador, envío incluido</span><strong id="total"></strong></div>
       <label class="check"><input type="checkbox" name="acepta" required> <span>Confirmo este pedido por el total indicado y acepto las <a href="legales.html" target="_blank" rel="noopener">condiciones y el aviso de privacidad</a>.</span></label>
       <p id="error" role="alert"></p>
       <button class="boton" type="submit">Enviar pedido por WhatsApp</button>
