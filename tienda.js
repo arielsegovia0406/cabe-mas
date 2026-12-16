@@ -9,14 +9,14 @@
       plazo: "plazo ficticio de prueba", garantia: "garantía ficticia de prueba", fotos: ["prueba"] });
     C.vendedor = { nombre: "Vendedor Ficticio", ruc: "0000000000001", correo: "prueba@example.com",
       whatsapp: "593990000000", direccion: "Dirección ficticia" };
-    C.producto.medidas = "medidas ficticias";
+    C.producto.medidas = "medidas ficticias"; C.producto.voltaje = "voltaje ficticio";
   }
 
   // El checkout solo abre con todos los datos reales completos.
   const faltan = [
     ...Object.entries(C.vendedor).filter(([, v]) => !v).map(([k]) => "vendedor." + k),
     ...["abierta", "proveedor_confirmado", "comprobante_listo", "plazo", "garantia"].filter((k) => !C[k]),
-    ...(C.fotos.length ? [] : ["fotos"]), ...(C.producto.medidas ? [] : ["producto.medidas"]),
+    ...(C.fotos.length ? [] : ["fotos"]), ...["medidas", "voltaje"].filter((k) => !C.producto[k]).map((k) => "producto." + k),
   ];
   const abierta = faltan.length === 0;
   const total = "$" + C.producto.precio.toFixed(2);
@@ -41,10 +41,11 @@
   $("contenido").textContent = `Incluye ${C.producto.incluye}.`
     + (C.producto.medidas ? ` Medidas: ${C.producto.medidas}.` : "");
   $("precio").textContent = $("total").textContent = total;
+  $("voltaje").textContent = C.producto.voltaje ? ", " + C.producto.voltaje : "";
   $("plazo").textContent = C.plazo || "por confirmar.";
   if (C.fotos.length && !prueba) {
     $("visual").replaceChildren(...C.fotos.map((src) => Object.assign(new Image(), { src, alt: C.producto.nombre })));
-    $("pie").textContent = "Fotos propias del producto.";
+    $("pie").textContent = C.pie_fotos || "Fotos del producto.";
   }
   medir("visita");
 
