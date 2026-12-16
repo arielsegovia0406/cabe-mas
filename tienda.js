@@ -38,13 +38,13 @@
   }
   if (!$("formulario")) return;
 
-  $("contenido").textContent = `${C.producto.bolsas} bolsas reutilizables y una bomba manual para sacar el aire.`
+  $("contenido").textContent = `Incluye ${C.producto.incluye}.`
     + (C.producto.medidas ? ` Medidas: ${C.producto.medidas}.` : "");
   $("precio").textContent = $("total").textContent = total;
   $("plazo").textContent = C.plazo || "por confirmar.";
   if (C.fotos.length && !prueba) {
     $("visual").replaceChildren(...C.fotos.map((src) => Object.assign(new Image(), { src, alt: C.producto.nombre })));
-    $("pie").textContent = "El volumen que ahorras depende de la prenda.";
+    $("pie").textContent = "Fotos propias del producto.";
   }
   medir("visita");
 
