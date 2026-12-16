@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabe Más · Kit de bolsas al vacío con bomba</title>
+<meta name="description" content="Guarda edredones y cobijas en menos espacio, sin aspiradora. Entrega en Guayaquil y pago al recibir.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<p class="aviso" id="aviso" hidden></p>
+<header><a class="marca" href="index.html">Cabe Más</a><a href="legales.html">Cambios y políticas</a></header>
+
+<main>
+  <section class="oferta">
+    <figure>
+      <div id="visual">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Ilustración: una pila de cobijas antes y después de guardarla al vacío">
+          <rect width="400" height="300" fill="#dcebe6"/>
+          <g fill="#e8825a"><rect x="34" y="104" width="140" height="44" rx="22"/><rect x="34" y="188" width="140" height="44" rx="22"/></g>
+          <rect x="28" y="146" width="152" height="44" rx="22" fill="#f4c56a"/>
+          <path d="M194 170h28m-9-9 9 9-9 9" fill="none" stroke="#17453b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="236" y="190" width="140" height="42" rx="7" fill="#fff" stroke="#17453b" stroke-width="2"/>
+          <g><rect x="246" y="197" width="120" height="9" rx="4" fill="#e8825a"/><rect x="246" y="207" width="120" height="9" rx="4" fill="#f4c56a"/><rect x="246" y="217" width="120" height="9" rx="4" fill="#e8825a"/></g>
+          <circle cx="306" cy="190" r="8" fill="#17453b"/>
+          <path d="M306 182v-52m-19 0h38m-28 0v-44h18v44" fill="none" stroke="#17453b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 235h360" stroke="#17453b" stroke-width="3"/>
+        </svg>
+      </div>
+      <figcaption id="pie">Ilustración. El volumen que ahorras depende de la prenda.</figcaption>
+    </figure>
+    <div>
+      <h1>Tus cobijas, en menos espacio y sin aspiradora</h1>
+      <p id="contenido"></p>
+      <p class="precio"><strong id="precio"></strong> precio final, envío en <span data-v="ciudad"></span> incluido</p>
+      <a class="boton" href="#pedido">Pedir y pagar al recibir</a>
+      <ul class="claves">
+        <li><b>Entrega:</b> <span id="plazo"></span></li>
+        <li><b>Pago:</b> al recibir el paquete.</li>
+        <li><b>Devolución:</b> 15 días hábiles, en dinero.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cómo se usa</h2>
+    <ol>
+      <li>Guarda la ropa <b>limpia y completamente seca</b>.</li>
+      <li>Cierra bien la bolsa y coloca la bomba sobre la válvula.</li>
+      <li>Saca el aire y vuelve a tapar la válvula.</li>
+    </ol>
+    <h2>Antes de comprar</h2>
+    <p>La bolsa no seca la ropa: si la guardas húmeda, puede aparecer moho. No la uses con cuero ni pieles, y mantenla lejos de niños pequeños y objetos punzantes. Con el tiempo puede entrar algo de aire; basta con volver a bombear.</p>
+  </section>
+
+  <section id="pedido">
+    <h2>Haz tu pedido</h2>
+    <p id="cerrada" class="cerrada" hidden>Todavía no recibimos pedidos. Estamos confirmando los últimos detalles de entrega.</p>
+    <form id="formulario" novalidate>
+      <label>Nombre y apellido <input name="nombre" autocomplete="name" maxlength="80" required></label>
+      <label>Celular <input name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="09XXXXXXXX" maxlength="20" required></label>
+      <label>Dirección en <span data-v="ciudad"></span> <input name="direccion" autocomplete="street-address" maxlength="160" required></label>
+      <label>Referencia para el repartidor <small>(opcional)</small> <input name="referencia" maxlength="120"></label>
+      <div class="total"><span>1 kit, envío incluido</span><strong id="total"></strong></div>
+      <label class="check"><input type="checkbox" name="acepta" required> <span>Confirmo este pedido por el total indicado y acepto las <a href="legales.html" target="_blank" rel="noopener">condiciones y el aviso de privacidad</a>.</span></label>
+      <p id="error" role="alert"></p>
+      <button class="boton" type="submit">Enviar pedido por WhatsApp</button>
+      <small>Se abrirá WhatsApp con tu pedido escrito. Debes pulsar enviar. Te confirmaremos disponibilidad y fecha antes de despachar.</small>
+    </form>
+    <div id="gracias" tabindex="-1" hidden>
+      <h3>Falta un paso: envía el mensaje</h3>
+      <p>Tu pedido es <b id="numero"></b>. Quedará registrado cuando recibamos tu WhatsApp, y confirmado cuando te respondamos.</p>
+      <a class="boton" id="abrir" target="_blank" rel="noopener">Abrir WhatsApp</a>
+      <pre id="mensaje" hidden></pre>
+      <button type="button" class="enlace" id="corregir">Corregir mis datos</button>
+    </div>
+  </section>
+</main>
+<footer id="vendedor"></footer>
+<script src="config.js"></script>
+<script src="tienda.js"></script>
+</body>
+</html>
