@@ -11,9 +11,9 @@ window.CONFIG = {
   "pie_fotos": "Fotos referenciales del proveedor.",
   "producto": {
     "nombre": "Limpiador a vapor de mano",
-    "precio": 34.99,
+    "precio": 35.00,
     "incluye": "manguera flexible, cepillo, boquilla recta y curva, jalador para vidrios, funda de tela, vaso medidor y embudo",
-    "medidas": "25,5 × 14 × 23 cm; tanque de 450 ml",
+    "medidas": null,
     "voltaje": null
   }
 }
